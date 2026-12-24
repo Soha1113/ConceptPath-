@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ConceptPath · Understand what to learn next</title>
+<link rel="stylesheet" href="conceptpath.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="lnav">
+    <a class="brand" href="index.html"><span class="mark">◆</span>ConceptPath</a>
+    <nav><a class="btn ghost sm" href="login.html">Log in</a><a class="btn sm" href="login.html#register">Get started</a></nav>
+  </div>
+
+  <header class="hero">
+    <p class="eyebrow">A knowledge gap and prerequisite tracker</p>
+    <h1>Understand <em>what to learn next.</em></h1>
+    <p>Struggling with a topic? ConceptPath maps how your concepts connect, finds the weak foundations underneath, and tells you exactly what to revise first.</p>
+    <a class="btn" href="login.html#register">Create your free account</a>
+    <a class="btn ghost" href="dashboard.html">View demo</a>
+  </header>
+
+  <main>
+    <section class="feat" aria-label="Features">
+      <div class="card"><h3>My Subjects</h3><p>Organize your courses in one place.</p></div>
+      <div class="card"><h3>Concept Maps</h3><p>Connect each concept to its prerequisites.</p></div>
+      <div class="card"><h3>Knowledge Status</h3><p>Mark what you understand and what needs work.</p></div>
+      <div class="card"><h3>Recommendations</h3><p>See which foundation to revise first.</p></div>
+    </section>
+
+    <section class="card preview">
+      <h2>See the gap, not just the topic</h2>
+      <p class="sub" style="margin:6px 0 14px">Process States is weak, and three concepts depend on it. ConceptPath tells you to start there.</p>
+      <svg viewBox="0 0 760 170" role="img" aria-label="Example prerequisite map">
+        <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#7c5cc4"/></marker></defs>
+        <g fill="none" stroke="#7c5cc4" stroke-width="2" marker-end="url(#a)">
+          <path d="M170 85H200"/><path d="M370 85H400"/><path d="M570 85H600"/>
+        </g>
+        <g font-family="Calibri,Segoe UI,sans-serif" font-size="14" fill="#faf6ff" text-anchor="middle">
+          <rect x="10" y="62" width="160" height="46" rx="12" fill="#221538" stroke="#34d399" stroke-width="2"/><text x="90" y="90">Processes</text>
+          <rect x="200" y="62" width="170" height="46" rx="12" fill="#221538" stroke="#fb7185" stroke-width="2"/><text x="285" y="90">Process States</text>
+          <rect x="400" y="62" width="170" height="46" rx="12" fill="#221538" stroke="#fbbf24" stroke-width="2"/><text x="485" y="90">CPU Scheduling</text>
+          <rect x="600" y="62" width="150" height="46" rx="12" fill="#221538" stroke="#fb7185" stroke-width="2"/><text x="675" y="90">Algorithms</text>
+        </g>
+      </svg>
+    </section>
+  </main>
+</div>
+<footer class="lf">ConceptPath · Web Technologies project</footer>
+  <script src="conceptpath.js"></script>
+</body>
+</html>
